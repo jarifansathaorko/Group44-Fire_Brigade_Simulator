@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="611.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.FireTruckDriver.TruckReadiness">
+   <children>
+      <Label layoutX="27.0" layoutY="27.0" prefHeight="45.0" prefWidth="217.0" text="Truck Readiness ">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+      <Label layoutX="62.0" layoutY="96.0" text="Fuel Level :" />
+      <Label layoutX="62.0" layoutY="136.0" text="Engine Condition :" />
+      <Label layoutX="62.0" layoutY="177.0" text="Water Supply :" />
+      <Label layoutX="62.0" layoutY="217.0" text="Hose Condition :" />
+      <Label layoutX="62.0" layoutY="258.0" text="Pump Condition :" />
+      <Label layoutX="62.0" layoutY="297.0" text="Emergency Equipment :" />
+      <Label layoutX="62.0" layoutY="336.0" text="Lights :" />
+      <Label layoutX="64.0" layoutY="378.0" text="Siren :" />
+      <Label layoutX="61.0" layoutY="414.0" text="Communication Equipment :" />
+      <Button layoutX="55.0" layoutY="485.0" mnemonicParsing="false" onAction="#clearonaction" prefHeight="45.0" prefWidth="65.0" text="clear" />
+      <Button layoutX="138.0" layoutY="485.0" mnemonicParsing="false" onAction="#submitreadinessonaction" prefHeight="45.0" prefWidth="116.0" text="Submit Readiness " />
+      <ComboBox fx:id="fuellevelcombobox" layoutX="136.0" layoutY="92.0" prefHeight="25.0" prefWidth="225.0" promptText="Select fuel level" />
+      <ComboBox fx:id="engineconditioncombobox" layoutX="169.0" layoutY="132.0" prefHeight="25.0" prefWidth="195.0" promptText="Select engine condition" />
+      <ComboBox fx:id="watersupplycombobox" layoutX="149.0" layoutY="173.0" prefHeight="25.0" prefWidth="217.0" promptText="Select water supply status" />
+      <ComboBox fx:id="hoseconditioncombobox" layoutX="166.0" layoutY="213.0" prefHeight="25.0" prefWidth="203.0" promptText="Select hose condition" />
+      <ComboBox fx:id="pumpconditioncombobox" layoutX="166.0" layoutY="254.0" prefHeight="25.0" prefWidth="203.0" promptText="Select pump condition" />
+      <ComboBox fx:id="equipmentcombobox" layoutX="196.0" layoutY="293.0" prefHeight="25.0" prefWidth="176.0" promptText="Select equipment status" />
+      <ComboBox fx:id="lightcombobox" layoutX="121.0" layoutY="332.0" prefHeight="25.0" prefWidth="254.0" promptText="Select lights status" />
+      <ComboBox fx:id="sirencombobox" layoutX="112.0" layoutY="374.0" prefHeight="25.0" prefWidth="267.0" promptText="Select siren status" />
+      <ComboBox fx:id="communicationcombobox" layoutX="57.0" layoutY="439.0" prefHeight="25.0" prefWidth="195.0" promptText="Select communication status" />
+   </children>
+</AnchorPane>
