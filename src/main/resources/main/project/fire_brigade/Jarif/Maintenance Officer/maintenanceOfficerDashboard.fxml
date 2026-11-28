@@ -37,9 +37,9 @@
             <Button mnemonicParsing="false" onAction="#logMaintenanceWorkButtonOnAction" prefHeight="102.0" prefWidth="324.0" text="Log Maintenance Work" />
             <Button mnemonicParsing="false" onAction="#updateVehicleAvailabilityButtonOnAction" prefHeight="85.0" prefWidth="324.0" text="Update Vehicle Availability" />
             <Button mnemonicParsing="false" onAction="#workshopDiagnosticResultButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Workshop Diagnostic Result" />
-            <Button mnemonicParsing="false" onAction="#SchedulePreventiveMaintenanceButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Schedule Preventive Maintenance" />
-            <Button mnemonicParsing="false" onAction="#RecordSparePartUsageButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Record Spare Part Usage" />
-            <Button mnemonicParsing="false" onAction="#generateEspenseSummaryButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Generate Expense Summary" />
+            <Button mnemonicParsing="false" onAction="#schedulePreventiveMaintenanceButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Schedule Preventive Maintenance" />
+            <Button mnemonicParsing="false" onAction="#recordSparePartUsageButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Record Spare Part Usage" />
+            <Button mnemonicParsing="false" onAction="#generateExpenseSummaryButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Generate Expense Summary" />
             <Button mnemonicParsing="false" onAction="#logoutButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Logout" />
          </children>
       </VBox>
@@ -53,7 +53,7 @@
             <Font name="System Bold" size="32.0" />
          </font>
       </Label>
-      <Label layoutX="724.0" layoutY="87.0" prefHeight="35.0" prefWidth="126.0">
+      <Label fx:id="userIdLabel" layoutX="724.0" layoutY="87.0" prefHeight="35.0" prefWidth="126.0">
          <font>
             <Font size="18.0" />
          </font>

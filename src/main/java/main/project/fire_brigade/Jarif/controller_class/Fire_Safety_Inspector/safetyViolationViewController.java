@@ -1,12 +1,9 @@
 package main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector;
 
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.RadioButton;
+import javafx.event.ActionEvent;
+import javafx.scene.control.*;
+import main.project.fire_brigade.Jarif.model_class.fire_safety_inspector.SafetyViolation;
 
-import javax.swing.table.TableColumn;
-import javax.swing.text.TableView;
-import java.awt.*;
-import java.awt.event.ActionEvent;
 
 public class safetyViolationViewController
 {
@@ -21,23 +18,23 @@ public class safetyViolationViewController
     @javafx.fxml.FXML
     private TextArea descriptionTextArea;
     @javafx.fxml.FXML
-    private TableView logSafetyViolationTableView;
+    private TableView<SafetyViolation> logSafetyViolationTableView;
     @javafx.fxml.FXML
-    private TableColumn violationLocationColumnView;
+    private TableColumn<SafetyViolation, String> violationLocationColumnView;
     @javafx.fxml.FXML
     private RadioButton highRadioButton;
     @javafx.fxml.FXML
-    private TableColumn idColumnView;
+    private TableColumn<SafetyViolation, String> idColumnView;
     @javafx.fxml.FXML
-    private ComboBox violationTypeCheckBox;
+    private TableColumn<SafetyViolation, String> severityLevelColumnView;
     @javafx.fxml.FXML
-    private TableColumn severityLevelColumnView;
+    private TableColumn<SafetyViolation, String> buildingNameColumnView;
     @javafx.fxml.FXML
-    private ComboBox buildingNameCheckBox;
+    private TableColumn<SafetyViolation, String> violationTypeColumnView;
     @javafx.fxml.FXML
-    private TableColumn buildingNameColumnView;
+    private ComboBox<String> violationTypeComboBox;
     @javafx.fxml.FXML
-    private TableColumn violationTypeColumnView;
+    private ComboBox<String> buildingNameComboBox;
 
     @javafx.fxml.FXML
     public void initialize() {

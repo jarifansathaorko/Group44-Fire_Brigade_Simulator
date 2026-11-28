@@ -1,19 +1,16 @@
 package main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector;
 
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.DatePicker;
+import javafx.event.ActionEvent;
+import javafx.scene.control.*;
+import main.project.fire_brigade.Jarif.model_class.fire_safety_inspector.InspectionSchedule;
 
-import javax.swing.table.TableColumn;
-import javax.swing.text.TableView;
-import java.awt.*;
-import java.awt.event.ActionEvent;
+import java.time.LocalDate;
+
 
 public class inspectionScheduleViewController
 {
     @javafx.fxml.FXML
-    private TextField buildingNameTextField;
-    @javafx.fxml.FXML
-    private TableColumn inspectorNameColumnView;
+    private TableColumn<InspectionSchedule, String> inspectorNameColumnView;
     @javafx.fxml.FXML
     private TextField inspectorNameTextField;
     @javafx.fxml.FXML
@@ -21,20 +18,25 @@ public class inspectionScheduleViewController
     @javafx.fxml.FXML
     private Label statusValidationMessageLabel;
     @javafx.fxml.FXML
-    private TableColumn inspectionDateColumnView;
+    private TableColumn<InspectionSchedule, LocalDate> inspectionDateColumnView;
     @javafx.fxml.FXML
-    private ComboBox TypeComboBox;
+    private TableColumn<InspectionSchedule, String> buildingNameColumnView;
     @javafx.fxml.FXML
-    private TableColumn buildingNameColumnView;
+    private TableColumn<InspectionSchedule, String> scheduleIdColumnView;
     @javafx.fxml.FXML
-    private TableColumn scheduleIdColumnView;
+    private TableView<InspectionSchedule> scheduleFireSafetyInspectionTableView;
     @javafx.fxml.FXML
-    private TableView scheduleFireSafetyInspectionTableView;
+    private TableColumn<InspectionSchedule, String> typeColumnView;
     @javafx.fxml.FXML
-    private TableColumn TypeColumnView;
+    private ComboBox<String> typeComboBox;
+    @javafx.fxml.FXML
+    private ComboBox<String> buildingNameComboBox;
 
     @javafx.fxml.FXML
     public void initialize() {
+        buildingNameComboBox.getItems().addAll("City Plaza", "Metro Tower", "Green Hospital", "Central Mall");
+        typeComboBox.getItems().addAll("Routine", "Emergency", "Follow-Up", "Annual");
+
     }
 
     @javafx.fxml.FXML

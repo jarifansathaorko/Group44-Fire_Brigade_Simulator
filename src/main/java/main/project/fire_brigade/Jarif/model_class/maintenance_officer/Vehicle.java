@@ -1,6 +1,7 @@
 package main.project.fire_brigade.Jarif.model_class.maintenance_officer;
 import java.io.Serializable;
-public class Vehicle {
+
+public class Vehicle implements Serializable {
     private String vehicleId, type, model, registrationNumber, category;
     private int year;
 

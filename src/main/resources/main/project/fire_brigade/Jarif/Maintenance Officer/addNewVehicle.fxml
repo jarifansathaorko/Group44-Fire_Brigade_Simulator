@@ -61,6 +61,6 @@
          </font>
       </Label>
       <Label fx:id="statusValidationMessageLabel" layoutX="82.0" layoutY="711.0" prefHeight="106.0" prefWidth="1094.0" />
-      <TextField fx:id="yearOfManufactureTextField1" layoutX="356.0" layoutY="390.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. 2010" />
+      <TextField fx:id="yearOfManufactureTextField" layoutX="356.0" layoutY="390.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. 2010" />
    </children>
 </AnchorPane>

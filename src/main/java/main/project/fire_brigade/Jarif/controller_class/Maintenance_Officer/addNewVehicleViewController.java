@@ -3,9 +3,7 @@ package main.project.fire_brigade.Jarif.controller_class.Maintenance_Officer;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
-
-import java.awt.*;
-import java.awt.event.ActionEvent;
+import javafx.event.ActionEvent;
 
 public class addNewVehicleViewController
 {
@@ -22,10 +20,12 @@ public class addNewVehicleViewController
     @javafx.fxml.FXML
     private TextField vehicleModelTextField;
     @javafx.fxml.FXML
-    private TextField yearOfManufactureTextField1;
+    private TextField yearOfManufactureTextField;
 
     @javafx.fxml.FXML
     public void initialize() {
+        vehicleTypeComboBox.getItems().addAll("Water Tanker", "Ladder Truck", "Ambulance", "Command Vehicle");
+        vehicleCategoryComboBox.getItems().addAll("Heavy", "Light", "Support");
     }
 
     @javafx.fxml.FXML

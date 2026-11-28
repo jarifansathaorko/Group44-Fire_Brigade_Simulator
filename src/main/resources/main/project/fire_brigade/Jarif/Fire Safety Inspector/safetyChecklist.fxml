@@ -11,7 +11,6 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane prefHeight="864.0" prefWidth="1232.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector.safetyChecklistViewController">
    <children>
       <Text layoutX="290.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Conduct Fire Safety Checklist" wrappingWidth="719.13671875">
@@ -89,7 +88,7 @@
             <Font size="24.0" />
          </font>
       </Text>
-      <TextArea fx:id="additionalNotesLabel" layoutX="630.0" layoutY="355.0" prefHeight="164.0" prefWidth="541.0" />
-      <ComboBox fx:id="buildingNameCheckBox" layoutX="267.0" layoutY="125.0" prefHeight="35.0" prefWidth="279.0" promptText="e.g. City Plaza" />
+      <TextArea fx:id="additionalNotesTextArea" layoutX="630.0" layoutY="355.0" prefHeight="164.0" prefWidth="541.0" />
+      <ComboBox fx:id="buildingNameComboBox" layoutX="267.0" layoutY="125.0" prefHeight="35.0" prefWidth="279.0" promptText="e.g. City Plaza" />
    </children>
 </AnchorPane>

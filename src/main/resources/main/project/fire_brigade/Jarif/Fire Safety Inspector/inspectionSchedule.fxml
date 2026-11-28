@@ -29,7 +29,7 @@
          </font>
       </Text>
       <TextField fx:id="inspectorNameTextField" layoutX="313.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" promptText="e.g. Abdur Rahman" />
-      <ComboBox fx:id="TypeComboBox" layoutX="802.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" promptText=" -- Routine --" />
+      <ComboBox fx:id="typeComboBox" layoutX="802.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" promptText=" -- Routine --" />
       <Button layoutX="1060.0" layoutY="119.0" mnemonicParsing="false" onAction="#scheduleButtonOnAction" prefHeight="64.0" prefWidth="157.0" text="Schedule">
          <font>
             <Font size="19.0" />
@@ -47,7 +47,7 @@
             <TableColumn fx:id="buildingNameColumnView" prefWidth="280.0" text="Building Name" />
             <TableColumn fx:id="inspectorNameColumnView" prefWidth="204.0" text="Inspector Name" />
             <TableColumn fx:id="inspectionDateColumnView" prefWidth="235.0" text="Inspection Date" />
-            <TableColumn fx:id="TypeColumnView" prefWidth="191.0" text="Type" />
+            <TableColumn fx:id="typeColumnView" prefWidth="191.0" text="Type" />
          </columns>
       </TableView>
       <Text layoutX="313.0" layoutY="140.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Inspector Name">
@@ -61,6 +61,6 @@
          </font>
       </Text>
       <DatePicker fx:id="inspectionDateDatePicker" layoutX="557.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" />
-      <ComboBox fx:id="buildingNameCheckBox" layoutX="73.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" promptText="e.g. City Plaza" />
+      <ComboBox fx:id="buildingNameComboBox" layoutX="73.0" layoutY="148.0" prefHeight="35.0" prefWidth="226.0" promptText="e.g. City Plaza" />
    </children>
 </AnchorPane>

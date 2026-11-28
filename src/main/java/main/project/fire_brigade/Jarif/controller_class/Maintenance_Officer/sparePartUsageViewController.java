@@ -8,7 +8,7 @@ import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 import main.project.fire_brigade.Jarif.model_class.maintenance_officer.SparePartUsage;
-
+import javafx.scene.control.cell.PropertyValueFactory;
 import java.time.LocalDate;
 
 public class sparePartUsageViewController
@@ -44,6 +44,16 @@ public class sparePartUsageViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        areaComboBox.getItems().addAll(
+                "Engine", "Braking System", "Water Pump", "Hydraulic System",
+                "Electrical System", "Tires & Suspension"
+        );
+        partNameColumnView.setCellValueFactory(new PropertyValueFactory<>("partName"));
+        quantityColumnView.setCellValueFactory(new PropertyValueFactory<>("quantity"));
+        unitPriceColumnView.setCellValueFactory(new PropertyValueFactory<>("unitPrice"));
+        areaColumnView.setCellValueFactory(new PropertyValueFactory<>("vehicleOrEquipmentArea"));
+        usageDateColumnView.setCellValueFactory(new PropertyValueFactory<>("usageDate"));
+        totalCostColumnView.setCellValueFactory(new PropertyValueFactory<>("totalCost"));
     }
 
     @javafx.fxml.FXML

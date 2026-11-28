@@ -9,16 +9,20 @@ import javafx.scene.control.TextField;
 public class expenseSummaryViewController
 {
     @javafx.fxml.FXML
-    private TextField yearComboBox;
-    @javafx.fxml.FXML
     private PieChart expensePieChart;
     @javafx.fxml.FXML
     private Label statusValidationMessageLabel;
     @javafx.fxml.FXML
-    private ComboBox<String> monthCombobox;
+    private TextField yearTextField;
+    @javafx.fxml.FXML
+    private ComboBox<String> monthComboBox;
 
     @javafx.fxml.FXML
     public void initialize() {
+        monthComboBox.getItems().setAll(
+                "January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December"
+        );
     }
 
     @javafx.fxml.FXML

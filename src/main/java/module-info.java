@@ -2,6 +2,14 @@ module main.project.fire_brigade {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.desktop;
+    requires javafx.graphics;
 
+    opens main.project.fire_brigade to javafx.fxml;
+    opens main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector to javafx.fxml;
+    opens main.project.fire_brigade.Jarif.model_class.fire_safety_inspector to javafx.base;
+    opens main.project.fire_brigade.Jarif.controller_class.Maintenance_Officer to javafx.fxml;
+    opens main.project.fire_brigade.Jarif.model_class.maintenance_officer to javafx.base;
+
+    exports main.project.fire_brigade;
     exports main.project.fire_brigade.Junayeed;
 }

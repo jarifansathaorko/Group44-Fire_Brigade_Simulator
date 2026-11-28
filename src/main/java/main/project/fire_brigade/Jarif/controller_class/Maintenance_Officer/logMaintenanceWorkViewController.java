@@ -9,7 +9,7 @@ import javafx.scene.control.TableView;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
 import main.project.fire_brigade.Jarif.model_class.maintenance_officer.MaintenanceRecord;
-
+import javafx.scene.control.cell.PropertyValueFactory;
 import java.time.LocalDate;
 
 public class logMaintenanceWorkViewController
@@ -41,6 +41,15 @@ public class logMaintenanceWorkViewController
 
     @javafx.fxml.FXML
     public void initialize() {
+        maintenanceTypeComboBox.getItems().addAll(
+                "Engine Repair", "Brake Service", "Pump Inspection", "Oil Change",
+                "Tire Replacement", "Electrical Repair","General Service"
+        );
+        vehicleIdColumnView.setCellValueFactory(new PropertyValueFactory<>("vehicleId"));
+        maintenanceTypeColumnView.setCellValueFactory(new PropertyValueFactory<>("maintenanceType"));
+        maintenanceCostColumnView.setCellValueFactory(new PropertyValueFactory<>("maintenanceCost"));
+        maintenanceDateColumnView.setCellValueFactory(new PropertyValueFactory<>("maintenanceDate"));
+        maintenanceDescriptionColumnView.setCellValueFactory(new PropertyValueFactory<>("description"));
     }
 
     @javafx.fxml.FXML
