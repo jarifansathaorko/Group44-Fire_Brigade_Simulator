@@ -8,7 +8,6 @@ import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextArea;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.StationResource;
 
@@ -25,12 +24,10 @@ public class ViewStationResourcesController {
     private Label headingLabel;
 
     ArrayList<StationResource> resourceList;
-    GenericDataStore<StationResource> stationStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         resourceList = new ArrayList<StationResource>();
-        stationStore = new GenericDataStore<StationResource>("StationInfo.bin");
         resourceList.add(new StationResource("Water", "5000 litres", "Central Station", "Mirpur"));
         resourceList.add(new StationResource("Foam", "250 litres", "Central Station", "Mirpur"));
         resourceList.add(new StationResource("First-aid kits", "12", "Central Station", "Mirpur"));
@@ -54,7 +51,6 @@ public class ViewStationResourcesController {
     public void actionButtonOnAction(ActionEvent actionEvent) {
         String str = "";
         ArrayList<StationResource> allResources = new ArrayList<StationResource>(resourceList);
-        allResources.addAll(stationStore.loadAll());
         for(StationResource sr : allResources){
             str += sr.getSummary() + "\n";
         }

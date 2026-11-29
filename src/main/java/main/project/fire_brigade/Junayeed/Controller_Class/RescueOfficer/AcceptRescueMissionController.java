@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.stage.Stage;
 
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescueMission;
 
@@ -28,12 +27,10 @@ public class AcceptRescueMissionController {
     private Label headingLabel;
 
     ArrayList<RescueMission> acceptedList;
-    GenericDataStore<RescueMission> missionStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         acceptedList = new ArrayList<RescueMission>();
-        missionStore = new GenericDataStore<RescueMission>("RescueMission.bin");
     }
 
     @javafx.fxml.FXML
@@ -64,7 +61,6 @@ public class AcceptRescueMissionController {
                     "Accepted",
                     "Mission accepted");
             acceptedList.add(rm);
-            missionStore.saveItem(rm);
 
             resultTA.setText("Mission Accepted: " + rm.toString());
             fieldOneTF.clear();

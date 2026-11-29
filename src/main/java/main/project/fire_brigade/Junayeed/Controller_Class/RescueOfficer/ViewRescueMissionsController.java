@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescueMission;
 
@@ -40,11 +39,9 @@ public class ViewRescueMissionsController {
     private Button filterButton;
 
     ArrayList<RescueMission> missionList;
-    GenericDataStore<RescueMission> missionStore;
 
     @javafx.fxml.FXML
     public void initialize() {
-        missionStore = new GenericDataStore<RescueMission>("RescueMission.bin");
         missionList = new ArrayList<RescueMission>();
         missionList.add(new RescueMission("RM-101", "Gulshan", "High", "Assigned", "Building fire"));
         missionList.add(new RescueMission("RM-102", "Uttara", "Medium", "Accepted", "Gas leak rescue"));
@@ -63,7 +60,6 @@ public class ViewRescueMissionsController {
 
     private ArrayList<RescueMission> getCombinedMissions() {
         ArrayList<RescueMission> combined = new ArrayList<RescueMission>(missionList);
-        combined.addAll(missionStore.loadAll());
         return combined;
     }
 

@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.FireTruck;
 
@@ -39,12 +38,10 @@ public class ViewAvailableFireTrucksController {
     private Button filterButton;
 
     ArrayList<FireTruck> truckList;
-    GenericDataStore<FireTruck> truckStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         truckList = new ArrayList<FireTruck>();
-        truckStore = new GenericDataStore<FireTruck>("FireTruck.bin");
 
         truckNumberTC.setCellValueFactory(new PropertyValueFactory<FireTruck, String>("truckNumber"));
         statusTC.setCellValueFactory(new PropertyValueFactory<FireTruck, String>("status"));
@@ -62,7 +59,6 @@ public class ViewAvailableFireTrucksController {
 
     private ArrayList<FireTruck> getCombinedTrucks() {
         ArrayList<FireTruck> combined = new ArrayList<FireTruck>(truckList);
-        combined.addAll(truckStore.loadAll());
         return combined;
     }
 

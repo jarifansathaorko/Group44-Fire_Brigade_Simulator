@@ -1,8 +1,7 @@
 package main.project.fire_brigade.Junayeed.Model_Class;
 
-import java.io.Serializable;
 
-public class StationIncident implements Serializable {
+public class StationIncident {
     private String incidentId;
     private String location;
     private String details;

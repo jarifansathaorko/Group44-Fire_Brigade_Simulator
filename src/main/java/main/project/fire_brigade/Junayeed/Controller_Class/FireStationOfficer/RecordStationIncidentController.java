@@ -6,7 +6,6 @@ import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.StationIncident;
 
@@ -38,13 +37,10 @@ public class RecordStationIncidentController {
 
 
     ArrayList<StationIncident> incidentList;
-    GenericDataStore<StationIncident> incidentStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         incidentList = new ArrayList<StationIncident>();
-        incidentStore = new GenericDataStore<StationIncident>("StationIncidents.bin");
-        incidentList.addAll(incidentStore.loadAll());
     }
 
     @javafx.fxml.FXML
@@ -78,7 +74,6 @@ public class RecordStationIncidentController {
                     "Pending"
             );
             incidentList.add(si);
-            incidentStore.saveItem(si);
 
             try{
                 File f = new File("StationIncidents.txt");

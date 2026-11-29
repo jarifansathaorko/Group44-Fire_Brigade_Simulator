@@ -1,8 +1,6 @@
 package main.project.fire_brigade.Junayeed.Model_Class;
 
-import java.io.Serializable;
-
-public class FireTruck implements Serializable {
+public class FireTruck {
     private String truckNumber;
     private String status;
     private String assignedDriver;

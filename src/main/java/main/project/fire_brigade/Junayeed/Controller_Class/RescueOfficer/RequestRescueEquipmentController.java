@@ -6,7 +6,6 @@ import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescueEquipment;
 
@@ -37,13 +36,10 @@ public class RequestRescueEquipmentController {
     private Label headingLabel;
 
     ArrayList<RescueEquipment> requestList;
-    GenericDataStore<RescueEquipment> equipmentStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         requestList = new ArrayList<RescueEquipment>();
-        equipmentStore = new GenericDataStore<RescueEquipment>(
-                "RescueEquipment.bin");
     }
     @javafx.fxml.FXML
     public void backButtonOnAction(ActionEvent actionEvent) {
@@ -77,7 +73,6 @@ public class RequestRescueEquipmentController {
                 return;
             }
             requestList.add(re);
-            equipmentStore.saveItem(re);
 
             try{
                 File f = new File("EquipmentRequests.txt");

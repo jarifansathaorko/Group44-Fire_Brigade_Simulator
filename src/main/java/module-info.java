@@ -4,6 +4,7 @@ module main.project.fire_brigade {
     requires javafx.fxml;
     requires javafx.graphics;
     requires java.desktop;
+    requires main.project.fire_brigade;
 
 
     opens main.project.fire_brigade to javafx.fxml;

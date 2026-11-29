@@ -6,7 +6,6 @@ import javafx.scene.Node;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.StationResource;
 
@@ -33,12 +32,9 @@ public class UpdateStationInformationController {
     private Label headingLabel;
 
     ArrayList<StationResource> stationInfoList;
-    GenericDataStore<StationResource> stationStore;
-
     @javafx.fxml.FXML
     public void initialize() {
         stationInfoList = new ArrayList<StationResource>();
-        stationStore = new GenericDataStore<StationResource>("StationInfo.bin");
     }
 
     @javafx.fxml.FXML
@@ -68,7 +64,6 @@ public class UpdateStationInformationController {
                     fieldOneTF.getText(),
                     fieldTwoTF.getText());
             stationInfoList.add(sr);
-            stationStore.saveItem(sr);
 
             try{
                 File f = new File("StationInfo.txt");

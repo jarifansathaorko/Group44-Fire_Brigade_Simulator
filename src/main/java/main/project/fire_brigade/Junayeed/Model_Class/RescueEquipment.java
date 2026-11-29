@@ -1,8 +1,7 @@
 package main.project.fire_brigade.Junayeed.Model_Class;
 
-import java.io.Serializable;
 
-public class RescueEquipment implements Serializable {
+public class RescueEquipment {
     private String missionId;
     private String equipmentName;
     private String quantity;

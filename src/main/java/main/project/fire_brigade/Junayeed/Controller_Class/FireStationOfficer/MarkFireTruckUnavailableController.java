@@ -8,7 +8,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.stage.Stage;
 
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.FireTruck;
 
@@ -34,12 +33,10 @@ public class MarkFireTruckUnavailableController {
     private Label headingLabel;
 
     ArrayList<FireTruck> unavailableList;
-    GenericDataStore<FireTruck> truckStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         unavailableList = new ArrayList<FireTruck>();
-        truckStore = new GenericDataStore<FireTruck>("FireTruck.bin");
     }
 
     @FXML
@@ -69,7 +66,6 @@ public class MarkFireTruckUnavailableController {
                     "None",
                     fieldTwoTF.getText());
             unavailableList.add(ft);
-            truckStore.saveItem(ft);
 
             resultTA.setText("Truck Marked Unavailable: " + ft.toString());
             fieldOneTF.clear();

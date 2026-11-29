@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescuedPerson;
 
@@ -50,11 +49,8 @@ public class RecordRescuedPersonController {
     private Button filterButton;
 
     ArrayList<RescuedPerson> personList;
-    GenericDataStore<RescuedPerson> personStore;
-
     @javafx.fxml.FXML
     public void initialize() {
-        personStore = new GenericDataStore<RescuedPerson>("RescuedPerson.bin");
         personList = new ArrayList<RescuedPerson>();
         personList.add(new RescuedPerson("Tanvir Ahmed", "34", "Safe", "RM-101"));
         personList.add(new RescuedPerson("Sadia Islam", "28", "Injured", "RM-101"));
@@ -69,7 +65,6 @@ public class RecordRescuedPersonController {
         conditionTC.setCellValueFactory(new PropertyValueFactory<RescuedPerson, String>("condition"));
         personMissionIdTC.setCellValueFactory(new PropertyValueFactory<RescuedPerson, String>("missionId"));
 
-        personList.addAll(personStore.loadAll());
         rescuedPersonTV.getItems().addAll(personList);
     }
     @javafx.fxml.FXML
@@ -125,7 +120,6 @@ public class RecordRescuedPersonController {
         );
         personList.add(rp);
         rescuedPersonTV.getItems().add(rp);
-        personStore.saveItem(rp);
 
         resultTA.setText("Rescued Person Recorded (Urgent Care: " + rp.needsUrgentCare() + "): " + rp.toString());
         fieldOneTF.clear();
@@ -145,7 +139,6 @@ public class RecordRescuedPersonController {
         rescuedPersonTV.getItems().clear();
         String str = "";
         ArrayList<RescuedPerson> all = new ArrayList<RescuedPerson>(personList);
-        all.addAll(personStore.loadAll());
         for(RescuedPerson rp : all){
             boolean match = false;
             if(selected.equals("All")){

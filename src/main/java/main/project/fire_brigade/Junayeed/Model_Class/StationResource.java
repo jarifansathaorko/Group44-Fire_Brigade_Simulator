@@ -2,7 +2,7 @@ package main.project.fire_brigade.Junayeed.Model_Class;
 
 import java.io.Serializable;
 
-public class StationResource implements Serializable {
+public class StationResource{
     private String resourceName;
     private String quantity;
     private String stationName;

@@ -7,7 +7,6 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.FireTruck;
 
@@ -44,7 +43,6 @@ public class AssignFireTruckController {
 
 
     ArrayList<FireTruck> assignedTruckList;
-    GenericDataStore<FireTruck> truckStore;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -54,9 +52,6 @@ public class AssignFireTruckController {
         assignedEmergencyTC.setCellValueFactory(new PropertyValueFactory<FireTruck, String>("assignedEmergency"));
 
         assignedTruckList = new ArrayList<FireTruck>();
-        truckStore = new GenericDataStore<FireTruck>("FireTruck.bin");
-
-        assignedTruckList.addAll(truckStore.loadAll());
         assignedTruckTV.getItems().addAll(assignedTruckList);
 
         truckCB.getItems().addAll("FT-101", "FT-103", "FT-105", "FT-106");
@@ -89,8 +84,6 @@ public class AssignFireTruckController {
                     fieldTwoTF.getText());
             assignedTruckList.add(ft);
             assignedTruckTV.getItems().add(ft);
-            truckStore.saveItem(ft);
-
             resultTA.setText("Truck Assigned: " + ft);
             fieldTwoTF.clear();
 

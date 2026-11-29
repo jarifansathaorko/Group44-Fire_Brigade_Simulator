@@ -8,14 +8,10 @@ import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
-import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescueMission;
 
-import java.io.File;
-import java.io.FileInputStream;
 import java.io.IOException;
-import java.io.ObjectInputStream;
 import java.util.ArrayList;
 
 public class ViewRescueHistoryController {
@@ -41,12 +37,10 @@ public class ViewRescueHistoryController {
     private TableColumn<RescueMission, String> summaryTC;
 
     ArrayList<RescueMission> historyList;
-    GenericDataStore<RescueMission> missionStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         historyList = new ArrayList<RescueMission>();
-        missionStore = new GenericDataStore<RescueMission>("RescueMission.bin");
         historyList.add(new RescueMission("RM-103",
                 "Banani",
                 "High",
@@ -81,13 +75,6 @@ public class ViewRescueHistoryController {
         for(RescueMission rm : historyList){
             rescueMissionTV.getItems().add(rm);
             str += rm.toString() + "\n";
-        }
-
-        for(RescueMission rm : missionStore.loadAll()){
-            if(rm.isCompleted()){
-                rescueMissionTV.getItems().add(rm);
-                str += rm.toString() + "\n";
-            }
         }
         resultTA.setText(str);
     }
