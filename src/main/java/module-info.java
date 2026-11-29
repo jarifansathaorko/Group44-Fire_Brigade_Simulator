@@ -28,9 +28,7 @@ module main.project.fire_brigade {
     opens main.project.fire_brigade.Junayeed.Controller_Class.RescueOfficer to javafx.fxml;
 
     exports main.project.fire_brigade;
-    exports main.project.fire_brigade.Jarif;
     exports main.project.fire_brigade.Bushra;
-    exports main.project.fire_brigade.Niha;
     exports main.project.fire_brigade.Junayeed;
     exports main.project.fire_brigade.Junayeed.Model_Class;
     exports main.project.fire_brigade.Junayeed.Controller_Class.FireStationOfficer;
