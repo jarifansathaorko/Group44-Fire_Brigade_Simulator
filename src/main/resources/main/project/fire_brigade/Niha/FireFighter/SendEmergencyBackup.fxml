@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Niha.controller_class.FireFighter.SendEmergencyBackupViewController">
+   <children>
+      <AnchorPane prefHeight="620.0" prefWidth="900.0" />
+      <AnchorPane layoutX="13.0" layoutY="17.0" prefHeight="620.0" prefWidth="900.0">
+         <children>
+            <Label fx:id="SendEmergencyBackUp" layoutX="57.0" layoutY="38.0" prefHeight="32.0" prefWidth="207.0" text="Send Emergency Backup">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="Component" layoutX="37.0" layoutY="87.0" prefHeight="32.0" prefWidth="106.0" text="Component">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="PersonalDB" layoutX="171.0" layoutY="90.0" prefWidth="150.0" promptText="Personal DB" />
+            <Label fx:id="ReasonForRequest" layoutX="41.0" layoutY="144.0" prefHeight="32.0" prefWidth="159.0" text="Reason For Request">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <TextField layoutX="631.0" layoutY="158.0" prefHeight="62.0" prefWidth="238.0" text="Confirm &amp; Send Emergency Backup">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </TextField>
+            <TextField layoutX="355.0" layoutY="119.0" prefHeight="235.0" prefWidth="247.0" />
+            <Label fx:id="EmergancyBackupSummary" layoutX="359.0" layoutY="70.0" prefHeight="40.0" prefWidth="238.0" text="Emergancy Backup Summary">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="EmergencyRestoration" layoutX="45.0" layoutY="176.0" prefHeight="26.0" prefWidth="166.0" promptText="Emergancy Restoration" />
+            <Label fx:id="EmergencyAction" layoutX="627.0" layoutY="99.0" prefHeight="40.0" prefWidth="158.0" text="Emergancy Action">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Button layoutX="807.0" layoutY="34.0" mnemonicParsing="false" onAction="#BackOnAction" text="Back" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

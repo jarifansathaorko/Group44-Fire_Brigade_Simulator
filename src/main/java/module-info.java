@@ -2,7 +2,11 @@ module main.project.fire_brigade {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.desktop;
+
     requires javafx.graphics;
+
+    requires jdk.httpserver;
+
 
     opens main.project.fire_brigade to javafx.fxml;
     opens main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector to javafx.fxml;

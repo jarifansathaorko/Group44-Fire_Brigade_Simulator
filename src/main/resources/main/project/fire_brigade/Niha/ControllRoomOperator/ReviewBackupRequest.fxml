@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Niha.controller_class.ControllRoomOperator.ReviewBackUpRequestViewController">
+   <children>
+      <AnchorPane prefHeight="620.0" prefWidth="900.0">
+         <children>
+            <Label fx:id="ReviewBackupRequests" layoutX="46.0" layoutY="33.0" prefHeight="28.0" prefWidth="163.0" text="Review Backup Requests">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="PendingBackupRequests" layoutX="32.0" layoutY="70.0" prefHeight="18.0" prefWidth="200.0" text="Pending Backup Requests">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TableView layoutY="96.0" prefHeight="200.0" prefWidth="517.0">
+              <columns>
+                <TableColumn fx:id="RequestID" prefWidth="75.0" text="Request ID" />
+                <TableColumn fx:id="IncidentId" prefWidth="75.0" text="Incident Id" />
+                  <TableColumn fx:id="RequestingUnit" prefWidth="104.79998779296875" text="Requesting Unit" />
+                  <TableColumn fx:id="Location" prefWidth="95.20001220703125" text="Location" />
+                  <TableColumn fx:id="Status" prefWidth="105.5999755859375" text="Status" />
+              </columns>
+            </TableView>
+            <Label fx:id="VBox" layoutX="530.0" layoutY="268.0" prefHeight="18.0" prefWidth="38.0" text="VBox:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Button layoutX="523.0" layoutY="297.0" mnemonicParsing="false" onAction="#ApproveRequestOnAction" prefHeight="26.0" prefWidth="131.0" text="Approve Request" />
+            <Button layoutX="741.0" layoutY="34.0" mnemonicParsing="false" onAction="#BackOnAction" text="Back" />
+            <Button layoutX="523.0" layoutY="381.0" mnemonicParsing="false" onAction="#EscalateOnAction" prefHeight="26.0" prefWidth="131.0" text="Escalate" />
+            <Button layoutX="523.0" layoutY="340.0" mnemonicParsing="false" onAction="#DenyRequestOnAction" prefHeight="26.0" prefWidth="131.0" text="Deny Request" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

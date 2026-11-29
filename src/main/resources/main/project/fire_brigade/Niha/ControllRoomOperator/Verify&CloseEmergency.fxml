@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Niha.controller_class.ControllRoomOperator.VerifyCloseEmergencyViewController">
+   <children>
+      <AnchorPane prefHeight="620.0" prefWidth="900.0" />
+      <AnchorPane layoutX="13.0" layoutY="10.0" prefHeight="620.0" prefWidth="900.0">
+         <children>
+            <Label fx:id="VerifyCloseEmergency" layoutX="46.0" layoutY="33.0" prefHeight="28.0" prefWidth="174.0" text="Verify &amp; Close Emergency">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="ActiveIncidents" layoutX="32.0" layoutY="70.0" prefHeight="18.0" prefWidth="200.0" text="Active Incidents">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TableView layoutY="96.0" prefHeight="200.0" prefWidth="517.0">
+               <columns>
+                  <TableColumn fx:id="IncidenID" prefWidth="75.0" text="Incident ID" />
+                  <TableColumn fx:id="Type" prefWidth="75.0" text="Type" />
+                  <TableColumn fx:id="Location" prefWidth="95.20001220703125" text="Location" />
+                  <TableColumn fx:id="Status" prefWidth="105.5999755859375" text="Status" />
+               </columns>
+            </TableView>
+            <TextField fx:id="ClosureNote" layoutX="558.0" layoutY="196.0" text="Closure Note">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </TextField>
+            <TextField layoutX="558.0" layoutY="235.0" prefHeight="119.0" prefWidth="174.0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </TextField>
+            <Label fx:id="ClosureVerification" layoutX="576.0" layoutY="41.0" prefHeight="20.0" prefWidth="138.0" text="Closure Verification">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Button layoutX="736.0" layoutY="27.0" mnemonicParsing="false" onAction="#BackOnAction" text="Back" />
+            <Button layoutX="574.0" layoutY="360.0" mnemonicParsing="false" onAction="#VarifyandCloseIncidentOnAction" text="Verify and Close Incidents" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

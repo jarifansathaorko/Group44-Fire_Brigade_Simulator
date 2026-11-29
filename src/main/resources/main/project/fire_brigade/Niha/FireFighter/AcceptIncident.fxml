@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Niha.controller_class.FireFighter.AcceptIncidentViewController">
+   <children>
+      <AnchorPane prefHeight="620.0" prefWidth="900.0">
+         <children>
+            <AnchorPane prefHeight="620.0" prefWidth="900.0">
+               <children>
+                  <TableView layoutY="96.0" prefHeight="200.0" prefWidth="517.0">
+                     <columns>
+                        <TableColumn fx:id="IncidentID" prefWidth="75.0" text="Incident ID" />
+                        <TableColumn fx:id="Type" prefWidth="75.0" text="Type" />
+                        <TableColumn fx:id="Location" prefWidth="95.20001220703125" text="Location" />
+                        <TableColumn fx:id="CurrentPriority" prefWidth="105.5999755859375" text="Current Priority" />
+                     </columns>
+                  </TableView>
+                  <TextField fx:id="AcceptSelectedIncident" layoutX="558.0" layoutY="92.0" prefHeight="262.0" prefWidth="224.0" text="           Accept selected Incident ">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextField>
+                  <Button layoutX="48.0" layoutY="54.0" mnemonicParsing="false" onAction="#AcceptIncidentOnAction" text="Accept Incident" />
+                  <Button layoutX="755.0" layoutY="39.0" mnemonicParsing="false" onAction="#BackOnAction" text="Back" />
+               </children>
+            </AnchorPane>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>
