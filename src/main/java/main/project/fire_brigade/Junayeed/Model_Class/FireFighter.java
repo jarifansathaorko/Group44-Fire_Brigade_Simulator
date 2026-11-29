@@ -1,6 +1,8 @@
 package main.project.fire_brigade.Junayeed.Model_Class;
 
-public class FireFighter {
+import java.io.Serializable;
+
+public class FireFighter implements Serializable {
     private String firefighterId;
     private String name;
     private String status;

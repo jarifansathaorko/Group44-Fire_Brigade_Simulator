@@ -13,10 +13,8 @@ import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.StationIncident;
 
 import java.awt.*;
-import java.io.File;
-import java.io.FileNotFoundException;
+
 import java.util.ArrayList;
-import java.util.Scanner;
 
 public class ViewCurrentEmergenciesController {
     @javafx.fxml.FXML

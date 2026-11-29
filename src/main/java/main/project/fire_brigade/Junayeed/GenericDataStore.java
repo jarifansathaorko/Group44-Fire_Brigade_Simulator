@@ -13,15 +13,14 @@ public class GenericDataStore<T extends Serializable> {
     public void saveItem(T item) {
         try {
             File f = new File(fileName);
-            FileOutputStream fos = null;
-            ObjectOutputStream oos = null;
-            if (f.exists()) {
+            FileOutputStream fos;
+            ObjectOutputStream oos;
+            if (f.exists() && f.length() > 0) {
                 fos = new FileOutputStream(f, true);
-                oos = new ObjectOutputStream(fos);
-            } else {
+            }else {
                 fos = new FileOutputStream(f);
-                oos = new ObjectOutputStream(fos);
             }
+            oos = new ObjectOutputStream(fos);
             oos.writeObject(item);
             oos.close();
         } catch (Exception e) {
@@ -32,25 +31,27 @@ public class GenericDataStore<T extends Serializable> {
     @SuppressWarnings("unchecked")
     public ArrayList<T> loadAll() {
         ArrayList<T> list = new ArrayList<T>();
-        FileInputStream fis = null;
         ObjectInputStream ois = null;
         try {
             File f = new File(fileName);
-            if (!f.exists()) {
+            if (!f.exists() || f.length() == 0) {
                 return list;
             }
-            fis = new FileInputStream(f);
+            FileInputStream fis = new FileInputStream(f);
             ois = new ObjectInputStream(fis);
             while (true) {
                 T item = (T) ois.readObject();
                 list.add(item);
             }
-        } catch (Exception e) {
+        } catch (EOFException e) {
+
+        }catch (Exception e) {
+            e.printStackTrace();
             try {
                 if (ois != null) {
                     ois.close();
                 }
-            } catch (Exception ex) {
+            } catch (Exception ignored) {
                 //
             }
         }

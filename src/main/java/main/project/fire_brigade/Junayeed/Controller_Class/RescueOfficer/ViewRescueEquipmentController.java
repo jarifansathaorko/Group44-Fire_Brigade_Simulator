@@ -8,6 +8,7 @@ import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextArea;
 import javafx.stage.Stage;
+import main.project.fire_brigade.Junayeed.GenericDataStore;
 import main.project.fire_brigade.Junayeed.HelloApplication;
 import main.project.fire_brigade.Junayeed.Model_Class.RescueEquipment;
 
@@ -24,10 +25,12 @@ public class ViewRescueEquipmentController {
     private Label headingLabel;
 
     ArrayList<RescueEquipment> equipmentList;
+    GenericDataStore<RescueEquipment> equipmentStore;
 
     @javafx.fxml.FXML
     public void initialize() {
         equipmentList = new ArrayList<RescueEquipment>();
+        equipmentStore = new GenericDataStore<RescueEquipment>("RescueEquipment.bin");
         equipmentList.add(new RescueEquipment("RM-101", "First Aid Kit", "10"));
         equipmentList.add(new RescueEquipment("RM-101", "Rescue Rope", "8"));
         equipmentList.add(new RescueEquipment("RM-102", "Breathing Apparatus", "5"));
@@ -49,8 +52,10 @@ public class ViewRescueEquipmentController {
 
     @javafx.fxml.FXML
     public void actionButtonOnAction(ActionEvent actionEvent) {
-        String str = "\n";
-        for(RescueEquipment re : equipmentList){
+        String str = " ";
+        ArrayList<RescueEquipment> allEquipment = new ArrayList<RescueEquipment>(equipmentList);
+        allEquipment.addAll(equipmentStore.loadAll());
+        for(RescueEquipment re : allEquipment){
             str += re.toString();
         }
         resultTA.setText(str);
