@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Niha.controller_class.FireFighter.CheckEquipmentCollectionViewController">
+   <children>
+      <AnchorPane prefHeight="620.0" prefWidth="900.0" />
+      <AnchorPane layoutX="43.0" layoutY="80.0" prefHeight="620.0" prefWidth="900.0">
+         <children>
+            <Label fx:id="CheckEquipmentCollection" layoutX="46.0" layoutY="33.0" prefHeight="28.0" prefWidth="186.0" text="Check Equipment Collection">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label layoutX="32.0" layoutY="70.0" prefHeight="18.0" prefWidth="200.0" text="Equipment Status Record">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TableView layoutY="96.0" prefHeight="200.0" prefWidth="517.0">
+               <columns>
+                  <TableColumn fx:id="EquipmentID" prefWidth="104.79998397827148" text="Equipment Id ID" />
+                  <TableColumn fx:id="Type" prefWidth="46.399993896484375" text="Type" />
+                  <TableColumn fx:id="Location" prefWidth="95.20001220703125" text="Location" />
+                  <TableColumn fx:id="Date" prefWidth="105.5999755859375" text="date" />
+                  <TableColumn fx:id="Status" prefWidth="105.5999755859375" text="Status" />
+               </columns>
+            </TableView>
+            <TextField layoutX="548.0" layoutY="136.0" prefHeight="119.0" prefWidth="174.0">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </TextField>
+            <Label fx:id="ReportSettings" layoutX="576.0" layoutY="41.0" prefHeight="20.0" prefWidth="138.0" text="Report Settings ">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Button layoutX="783.0" layoutY="38.0" mnemonicParsing="false" onAction="#BackOnAction" text="Back" />
+            <Button layoutX="576.0" layoutY="81.0" mnemonicParsing="false" onAction="#IncidentorDamageNoteOnAction" prefHeight="26.0" prefWidth="159.0" text="Incident or Damage Note" />
+            <Button layoutX="555.0" layoutY="283.0" mnemonicParsing="false" onAction="#GenerateReportOnAction" prefHeight="26.0" prefWidth="159.0" text="Generate Report" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
