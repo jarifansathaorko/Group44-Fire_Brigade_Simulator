@@ -1,0 +1,1 @@
+StationIncident{incidentId='INC-101', location='Badda', details='Explosion', incidentType='Gas Leak', assignedTruck='Pending'}

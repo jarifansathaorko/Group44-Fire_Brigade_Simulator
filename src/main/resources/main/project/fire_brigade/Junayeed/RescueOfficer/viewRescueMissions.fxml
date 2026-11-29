@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="520.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Junayeed.Controller_Class.RescueOfficer.ViewRescueMissionsController">
+    <children>
+        <Label fx:id="headingLabel" layoutX="24.0" layoutY="18.0" text="View &amp; Filter Rescue Missions">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label fx:id="descriptionLabel" layoutX="24.0" layoutY="48.0" text="Filter rescue missions by priority level and inspect mission details." />
+        <Label layoutX="24.0" layoutY="84.0" text="Filter Priority:" />
+        <ComboBox fx:id="filterPriorityCB" layoutX="110.0" layoutY="80.0" prefWidth="145.0" promptText="Select Priority" />
+        <Button fx:id="filterButton" layoutX="270.0" layoutY="80.0" mnemonicParsing="false" onAction="#filterButtonOnAction" text="Filter Missions" />
+        <Button fx:id="actionButton" layoutX="380.0" layoutY="80.0" mnemonicParsing="false" onAction="#actionButtonOnAction" text="Load All Missions" />
+        <TableView fx:id="rescueMissionTV" layoutX="24.0" layoutY="120.0" prefHeight="210.0" prefWidth="632.0">
+            <columns>
+                <TableColumn fx:id="missionIdTC" prefWidth="105.0" text="Mission ID" />
+                <TableColumn fx:id="locationTC" prefWidth="120.0" text="Location" />
+                <TableColumn fx:id="priorityTC" prefWidth="100.0" text="Priority" />
+                <TableColumn fx:id="missionStatusTC" prefWidth="115.0" text="Status" />
+                <TableColumn fx:id="summaryTC" prefWidth="190.0" text="Summary" />
+            </columns>
+        </TableView>
+        <TextArea fx:id="resultTA" editable="false" layoutX="24.0" layoutY="345.0" prefHeight="110.0" prefWidth="632.0" />
+        <Button layoutX="24.0" layoutY="472.0" mnemonicParsing="false" onAction="#backButtonOnAction" text="Back to Dashboard" />
+    </children>
+</AnchorPane>
