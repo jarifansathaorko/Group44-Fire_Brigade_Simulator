@@ -6,8 +6,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="611.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.FireTruckDriver.TruckReadiness">
+<AnchorPane prefHeight="558.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.FireTruckDriver.TruckReadiness">
    <children>
       <Label layoutX="27.0" layoutY="27.0" prefHeight="45.0" prefWidth="217.0" text="Truck Readiness ">
          <font>
@@ -34,5 +33,6 @@
       <ComboBox fx:id="lightcombobox" layoutX="121.0" layoutY="332.0" prefHeight="25.0" prefWidth="254.0" promptText="Select lights status" />
       <ComboBox fx:id="sirencombobox" layoutX="112.0" layoutY="374.0" prefHeight="25.0" prefWidth="267.0" promptText="Select siren status" />
       <ComboBox fx:id="communicationcombobox" layoutX="57.0" layoutY="439.0" prefHeight="25.0" prefWidth="195.0" promptText="Select communication status" />
+      <Button layoutX="375.0" layoutY="495.0" mnemonicParsing="false" onAction="#backonaction" prefHeight="25.0" prefWidth="203.0" text="back" />
    </children>
 </AnchorPane>

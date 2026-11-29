@@ -6,7 +6,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.FireTruckDriver.HandoverNote">
    <children>
       <Label layoutX="66.0" layoutY="33.0" prefHeight="38.0" prefWidth="196.0" text="Handover Note">
@@ -20,5 +19,6 @@
       <Button layoutX="464.0" layoutY="279.0" mnemonicParsing="false" onAction="#savenoteonaction" text="Save Note" />
       <TextArea fx:id="currentincidenttruckstatustextarea" layoutX="66.0" layoutY="118.0" prefHeight="45.0" prefWidth="469.0" />
       <TextArea fx:id="importantinformationnextdrivertextarea" layoutX="66.0" layoutY="208.0" prefHeight="45.0" prefWidth="469.0" />
+      <Button layoutX="66.0" layoutY="279.0" mnemonicParsing="false" onAction="#backonaction" prefHeight="25.0" prefWidth="142.0" text="back" />
    </children>
 </AnchorPane>

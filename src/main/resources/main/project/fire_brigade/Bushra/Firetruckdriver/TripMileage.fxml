@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="342.0" prefWidth="421.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.FireTruckDriver.TripMileage">
    <children>
       <Label layoutX="27.0" layoutY="25.0" text="Trip Mileage">
@@ -25,5 +24,6 @@
       <TextField fx:id="endingodometertextfield" layoutX="210.0" layoutY="106.0" />
       <TextField fx:id="calculatetripdistancetextfield" layoutX="200.0" layoutY="173.0" />
       <DatePicker fx:id="tripdatedatepicker" layoutX="87.0" layoutY="140.0" />
+      <Button layoutX="50.0" layoutY="252.0" mnemonicParsing="false" onAction="#backonaction" prefHeight="25.0" prefWidth="142.0" text="back" />
    </children>
 </AnchorPane>

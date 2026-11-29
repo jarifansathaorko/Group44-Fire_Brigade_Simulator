@@ -33,7 +33,7 @@
       <TextField fx:id="emergencydetailstextfield" layoutX="398.0" layoutY="112.0" />
       <TextField fx:id="informationtextfield" layoutX="205.0" layoutY="201.0" />
       <TextField fx:id="verificationstatustextfield" layoutX="145.0" layoutY="236.0" />
-      <TableView fx:id="assignedincidentstableview" layoutX="41.0" layoutY="332.0" prefHeight="314.0" prefWidth="541.0">
+      <TableView fx:id="assignedincidentstableview" layoutX="41.0" layoutY="332.0" prefHeight="285.0" prefWidth="541.0">
         <columns>
           <TableColumn fx:id="IncidentIDtableview" prefWidth="100.0" text="Incident ID" />
           <TableColumn fx:id="Typetableview" prefWidth="87.0" text="Type" />
@@ -42,5 +42,6 @@
             <TableColumn fx:id="Statustableview" prefWidth="129.5" text="Status" />
         </columns>
       </TableView>
+      <Button layoutX="43.0" layoutY="627.0" mnemonicParsing="false" onAction="#backonaction" prefHeight="25.0" prefWidth="142.0" text="back" />
    </children>
 </AnchorPane>

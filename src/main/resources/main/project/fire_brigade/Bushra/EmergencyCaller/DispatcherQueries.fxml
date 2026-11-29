@@ -6,7 +6,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="402.0" prefWidth="548.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Bushra.controller_class.EmergencyCaller.DispatcherQueries">
    <children>
       <Label layoutX="25.0" layoutY="23.0" text="Dispatcher Queries">
@@ -30,5 +29,6 @@
       <TextArea fx:id="additionalinformationtextarea" layoutX="37.0" layoutY="268.0" prefHeight="61.0" prefWidth="472.0" />
       <Button layoutX="347.0" layoutY="340.0" mnemonicParsing="false" onAction="#clearonaction" text="clear" />
       <Button layoutX="401.0" layoutY="340.0" mnemonicParsing="false" onAction="#SubmitResponseonaction" text="Submit Response" />
+      <Button layoutX="38.0" layoutY="340.0" mnemonicParsing="false" onAction="#backonaction" text="Back" />
    </children>
 </AnchorPane>

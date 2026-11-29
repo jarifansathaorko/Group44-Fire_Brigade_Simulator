@@ -56,9 +56,7 @@ public class DispatcherQuery {
                 ", askedAt=" + askedAt +
                 '}';
     }
-
     public void submitResponse(String answer) {
         this.answer = answer;
     }
-
 }
