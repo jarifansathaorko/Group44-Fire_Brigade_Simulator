@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="540.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Junayeed.Controller_Class.FireStationOfficer.AssignFireTruckController">
+    <children>
+        <Label fx:id="headingLabel" layoutX="24.0" layoutY="18.0" text="Assign Fire Truck">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label fx:id="descriptionLabel" layoutX="24.0" layoutY="48.0" text="Select an available fire truck and assign it to an active emergency." />
+        <Label fx:id="fieldOneLabel" layoutX="24.0" layoutY="84.0" text="Select Truck:" />
+        <ComboBox fx:id="truckCB" layoutX="115.0" layoutY="80.0" prefWidth="150.0" promptText="Choose Truck" />
+        <Label fx:id="fieldTwoLabel" layoutX="285.0" layoutY="84.0" text="Emergency ID:" />
+        <TextField fx:id="fieldTwoTF" layoutX="380.0" layoutY="80.0" prefWidth="150.0" promptText="e.g. EM-2026-05" />
+        <Button fx:id="actionButton" layoutX="545.0" layoutY="80.0" mnemonicParsing="false" onAction="#actionButtonOnAction" text="Assign Truck" />
+        <TableView fx:id="assignedTruckTV" layoutX="24.0" layoutY="122.0" prefHeight="200.0" prefWidth="632.0">
+            <columns>
+                <TableColumn fx:id="truckNumberTC" prefWidth="140.0" text="Truck Number" />
+                <TableColumn fx:id="statusTC" prefWidth="140.0" text="Status" />
+                <TableColumn fx:id="assignedDriverTC" prefWidth="170.0" text="Assigned Driver" />
+                <TableColumn fx:id="assignedEmergencyTC" prefWidth="180.0" text="Assigned Emergency" />
+            </columns>
+        </TableView>
+        <TextArea fx:id="resultTA" editable="false" layoutX="24.0" layoutY="336.0" prefHeight="120.0" prefWidth="632.0" />
+        <Button layoutX="24.0" layoutY="480.0" mnemonicParsing="false" onAction="#backButtonOnAction" text="Back to Dashboard" />
+    </children>
+</AnchorPane>
