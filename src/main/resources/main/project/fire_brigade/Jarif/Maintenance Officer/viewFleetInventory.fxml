@@ -36,5 +36,6 @@
          </font>
       </Text>
       <Label fx:id="totalFleetCountLabel" layoutX="218.0" layoutY="722.0" prefHeight="31.0" prefWidth="142.0" />
+      <Button layoutX="43.0" layoutY="23.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="44.0" prefWidth="97.0" text="Back" />
    </children>
 </AnchorPane>

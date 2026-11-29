@@ -8,13 +8,17 @@ import javafx.scene.control.Label;
 import javafx.stage.Stage;
 import main.project.fire_brigade.HelloApplication;
 
+
 import java.io.IOException;
+
 
 public class maintenanceOfficerDashboardViewController
 {
     @javafx.fxml.FXML
+    private Label userIdLabel;
     public void initialize() {
     }
+
 
 
     @javafx.fxml.FXML
@@ -28,9 +32,13 @@ public class maintenanceOfficerDashboardViewController
 
 
     @javafx.fxml.FXML
-    public void logoutButtonOnAction(ActionEvent actionEvent) {
+    public void logoutButtonOnAction(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("LoginViewFireBrigade.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.close();
+        stage.setTitle("Fire Brigade Login");
+        stage.setScene(scene);
+        stage.show();
     }
 
     @javafx.fxml.FXML

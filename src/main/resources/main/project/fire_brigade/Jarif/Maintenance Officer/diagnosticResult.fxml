@@ -12,7 +12,6 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-
 <AnchorPane prefHeight="863.0" prefWidth="1282.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Jarif.controller_class.Maintenance_Officer.diagnosticResultViewController">
    <children>
       <Text layoutX="252.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Record Workshop Diagnostic Result" wrappingWidth="819.13671875">
@@ -46,7 +45,7 @@
          </font>
       </Text>
       <TextArea fx:id="diagnosticNoteTextArea" layoutX="95.0" layoutY="422.0" prefHeight="64.0" prefWidth="443.0" />
-      <TextField fx:id="vehicleIdTextField" layoutX="385.0" layoutY="152.0" prefHeight="35.0" prefWidth="779.0" promptText="e.g. V-101" />
+      <TextField fx:id="vehicleIdTextField" layoutX="385.0" layoutY="152.0" prefHeight="35.0" prefWidth="779.0" promptText="101" />
       <TextField fx:id="diagnosticTestTextField" layoutX="385.0" layoutY="210.0" prefHeight="35.0" prefWidth="779.0" promptText="e.g. Brake Test" />
       <ComboBox fx:id="resultStatusComboBox" layoutX="385.0" layoutY="329.0" prefHeight="35.0" prefWidth="779.0" promptText=" -- Select Result --" />
       <DatePicker fx:id="diagnosticDateDatePicker" layoutX="385.0" layoutY="267.0" prefHeight="35.0" prefWidth="779.0" promptText="-- Select Date --" />
@@ -75,5 +74,6 @@
             <Font size="21.0" />
          </font>
       </Text>
+      <Button layoutX="38.0" layoutY="32.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="44.0" prefWidth="97.0" text="Back" />
    </children>
 </AnchorPane>

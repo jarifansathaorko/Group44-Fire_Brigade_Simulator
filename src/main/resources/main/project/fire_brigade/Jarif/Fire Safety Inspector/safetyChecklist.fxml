@@ -90,5 +90,6 @@
       </Text>
       <TextArea fx:id="additionalNotesTextArea" layoutX="630.0" layoutY="355.0" prefHeight="164.0" prefWidth="541.0" />
       <ComboBox fx:id="buildingNameComboBox" layoutX="267.0" layoutY="125.0" prefHeight="35.0" prefWidth="279.0" promptText="e.g. City Plaza" />
+      <Button layoutX="44.0" layoutY="34.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="44.0" prefWidth="97.0" text="Back" />
    </children>
 </AnchorPane>

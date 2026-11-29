@@ -35,10 +35,10 @@
             <Button mnemonicParsing="false" onAction="#addNewVehicleButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Add New Vehicle" />
             <Button mnemonicParsing="false" onAction="#viewFleetInventoryButtonOnAction" prefHeight="88.0" prefWidth="324.0" text="View Fleet Inventory" />
             <Button mnemonicParsing="false" onAction="#logMaintenanceWorkButtonOnAction" prefHeight="102.0" prefWidth="324.0" text="Log Maintenance Work" />
-            <Button mnemonicParsing="false" onAction="#updateVehicleAvailabilityButtonOnAction" prefHeight="85.0" prefWidth="324.0" text="Update Vehicle Availability" />
-            <Button mnemonicParsing="false" onAction="#workshopDiagnosticResultButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Workshop Diagnostic Result" />
-            <Button mnemonicParsing="false" onAction="#schedulePreventiveMaintenanceButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Schedule Preventive Maintenance" />
             <Button mnemonicParsing="false" onAction="#recordSparePartUsageButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Record Spare Part Usage" />
+            <Button mnemonicParsing="false" onAction="#updateVehicleAvailabilityButtonOnAction" prefHeight="85.0" prefWidth="324.0" text="Update Vehicle Availability" />
+            <Button mnemonicParsing="false" onAction="#schedulePreventiveMaintenanceButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Schedule Preventive Maintenance" />
+            <Button mnemonicParsing="false" onAction="#workshopDiagnosticResultButtonOnAction" prefHeight="97.0" prefWidth="324.0" text="Workshop Diagnostic Result" />
             <Button mnemonicParsing="false" onAction="#generateExpenseSummaryButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Generate Expense Summary" />
             <Button mnemonicParsing="false" onAction="#logoutButtonOnAction" prefHeight="81.0" prefWidth="324.0" text="Logout" />
          </children>

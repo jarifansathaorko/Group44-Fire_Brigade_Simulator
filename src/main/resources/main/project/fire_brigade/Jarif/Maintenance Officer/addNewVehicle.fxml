@@ -45,12 +45,12 @@
             <Font size="21.0" />
          </font>
       </Text>
-      <TextField fx:id="vehicleIdTextField" layoutX="356.0" layoutY="144.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. V-101" />
+      <TextField fx:id="vehicleIdTextField" layoutX="356.0" layoutY="144.0" prefHeight="31.0" prefWidth="843.0" promptText="101" />
       <TextField fx:id="vehicleModelTextField" layoutX="356.0" layoutY="266.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. Scania 320" />
       <ComboBox fx:id="vehicleTypeComboBox" layoutX="356.0" layoutY="206.0" prefHeight="31.0" prefWidth="843.0" promptText=" -- Select Type --" />
       <ComboBox fx:id="vehicleCategoryComboBox" layoutX="356.0" layoutY="466.0" prefHeight="31.0" prefWidth="843.0" promptText=" -- Select Category --" />
       <TextField fx:id="registrationNumberTextField" layoutX="356.0" layoutY="328.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. DHAKA-METRO-KA-1234" />
-      <Button layoutX="441.0" layoutY="574.0" mnemonicParsing="false" onAction="#addVehicleButtonOnAction" prefHeight="25.0" prefWidth="343.0" text="Add Vehicle">
+      <Button layoutX="206.0" layoutY="573.0" mnemonicParsing="false" onAction="#addVehicleButtonOnAction" prefHeight="25.0" prefWidth="343.0" text="Add Vehicle">
          <font>
             <Font size="20.0" />
          </font>
@@ -60,7 +60,16 @@
             <Font size="18.0" />
          </font>
       </Label>
-      <Label fx:id="statusValidationMessageLabel" layoutX="82.0" layoutY="711.0" prefHeight="106.0" prefWidth="1094.0" />
+      <Label fx:id="statusValidationMessageLabel" layoutX="82.0" layoutY="711.0" prefHeight="44.0" prefWidth="1094.0">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
       <TextField fx:id="yearOfManufactureTextField" layoutX="356.0" layoutY="390.0" prefHeight="31.0" prefWidth="843.0" promptText="e.g. 2010" />
+      <Button layoutX="34.0" layoutY="24.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="44.0" prefWidth="97.0" text="Back" />
+      <Button layoutX="685.0" layoutY="573.0" mnemonicParsing="false" onAction="#viewFleetButtonOnAction" prefHeight="25.0" prefWidth="343.0" text="View Fleet">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
    </children>
 </AnchorPane>

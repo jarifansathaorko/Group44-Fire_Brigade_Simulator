@@ -6,7 +6,7 @@
 <?import javafx.scene.shape.Line?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="883.0" prefWidth="1258.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector.fireSafetyInspectorViewController">
+<AnchorPane prefHeight="883.0" prefWidth="1258.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.project.fire_brigade.Jarif.controller_class.Fire_Safety_Inspector.fireSafetyInspectorDashboardViewController">
    <children>
       <Label layoutX="14.0" layoutY="14.0" prefHeight="48.0" prefWidth="493.0" text="Fire Safety Inspector Dashboard" textAlignment="CENTER">
          <font>

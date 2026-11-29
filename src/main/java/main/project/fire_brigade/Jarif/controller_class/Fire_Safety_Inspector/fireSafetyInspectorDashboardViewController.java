@@ -11,7 +11,7 @@ import main.project.fire_brigade.HelloApplication;
 import java.io.IOException;
 
 
-public class fireSafetyInspectorViewController
+public class fireSafetyInspectorDashboardViewController
 {
     @javafx.fxml.FXML
     private Label userIdLabel;
@@ -22,9 +22,13 @@ public class fireSafetyInspectorViewController
 
 
     @javafx.fxml.FXML
-    public void logoutButtonOnAction(ActionEvent actionEvent) {
+    public void logoutButtonOnAction(ActionEvent actionEvent) throws IOException {
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("LoginViewFireBrigade.fxml"));
+        Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.close();
+        stage.setTitle("Fire Brigade Login");
+        stage.setScene(scene);
+        stage.show();
     }
 
     @javafx.fxml.FXML
