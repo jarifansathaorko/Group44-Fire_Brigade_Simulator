@@ -79,17 +79,8 @@ public class diagnosticResultViewController
             statusValidationMessageLabel.setText("Please fill up all fields!");
             return;
         }
-        // Step 3: Check if Vehicle ID exists using a simple for loop
-        boolean vehicleFound = false;
-        for (Vehicle v : addNewVehicleViewController.vehicleList) {
-            if (v.getVehicleId().equals(vehicleId)) {
-                vehicleFound = true;
-            }
-        }
-        if (vehicleFound == false) {
-            statusValidationMessageLabel.setText("Error: Vehicle ID not found!");
-            return;
-        }
+
+
 
 
         DiagnosticResult result = new DiagnosticResult(vehicleId, testName, status, notes, date);

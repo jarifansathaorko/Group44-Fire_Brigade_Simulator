@@ -71,16 +71,7 @@ public class preventiveMaintenanceViewController
             statusValidationMessageLabel.setText("Please fill up all fields!");
             return;
         }
-        boolean vehicleFound = false;
-        for (Vehicle v : addNewVehicleViewController.vehicleList) {
-            if (v.getVehicleId().equals(vehicleId)) {
-                vehicleFound = true;
-            }
-        }
-        if (vehicleFound == false) {
-            statusValidationMessageLabel.setText("Error: Vehicle ID not found!");
-            return;
-        }
+
 
 
 
